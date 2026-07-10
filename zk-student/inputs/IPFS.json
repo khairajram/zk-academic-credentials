@@ -1,0 +1,9 @@
+{
+  "name": "Semester 5 Grade Card",
+  "description": "ZK-verified grade card NFT for student 2024CS001",
+  "image": "ipfs://Qm123.../gradecard.png",
+  "attributes": [
+    { "trait_type": "Semester", "value": "5" },
+    { "trait_type": "MerkleRoot", "value": "20379279..." }
+  ]
+}
